@@ -1,5 +1,2 @@
-Task 1 - LED display
-
-Open microbit_display.py at https://python.microbit.org/ and send it to the micro:bit.
-The display starts at 1. Press A three times to see 2, 3 and 1.
-The camera is not needed.
+## Task 1
+Flash Task1/microbit_display.py to the micro:bit. A cycles 1, 2, 3, 1. B reverses the order. Press both together within 120 ms to reset to 1. Release before the next action.

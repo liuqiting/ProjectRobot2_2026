@@ -1,21 +1,15 @@
 Task 3 - SHA-256
+Complete steps 1-4 in Task2.txt before continuing.
+5. Once both people are enrolled, press K1 on a green match. The LCD shows a 16-character digest prefix for up to three seconds. Switch faces or leave the frame to check that it clears immediately. Set PRINT_FULL_DIGEST to False before sharing the serial console publicly.
+6. The digest describes a single feature sample. Different captures of the same person can produce different digests. Do not use digest equality for recognition. Keep biometric data and logs private.
 
-Hardware: Yahboom Tiny:bit Pro with the K210 camera.
+## PC verification
+Run these commands from the extracted folder with Python 3.9 or later.
 
-1. Back up main.py on the K210 TF card. Copy K210/main.py to the card root.
-   Keep the original KPU models on the card. This archive contains code only.
-2. Flash microbit/microbit_k210.py to the micro:bit using https://python.microbit.org/
-   Connect the K210 cable (micro:bit P1 TX, P2 RX, 115200 baud).
-3. Restart the robot. Show one face at a time and press K1 to enrol each of
-   two volunteers. Restarting clears both enrolments.
+    python Tasks2_3/PC/face_hash.py
+    python Tasks2_3/PC/face_hash.py --log
+    python test_project.py
 
-The camera program is based on Yahboom's Tiny:bit Pro face recognition example.
-https://www.yahboom.net/study/Tinybit-Pro/7724/
-It is the same program for Tasks 2 and 3. No need to flash it twice.
+The optional log contains synthetic check outcomes only. These offline tests do not validate the physical boards. Repeat the steps above before presenting the revised version as hardware-tested.
 
-Wait for a green box around an enrolled face, then press K1.
-The K210 hashes the current face feature. The LCD shows the first 16 hex
-characters. The full SHA-256 digest goes to the K210 serial console.
-
-Optional PC check: run python PC/face_hash.py with Python 3.
-This uses fixed bytes, not camera input. Both checks should print True.
+Camera pipeline adapted from the [Yahboom Tiny:bit Pro example](https://www.yahboom.net/study/Tinybit-Pro/7724/) and the supplied project code.

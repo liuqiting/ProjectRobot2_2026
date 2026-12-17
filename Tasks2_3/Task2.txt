@@ -1,18 +1,5 @@
-Task 2 - Face recognition
-
-Hardware: Yahboom Tiny:bit Pro with the K210 camera.
-
-1. Back up main.py on the K210 TF card. Copy K210/main.py to the card root.
-   Keep the original KPU models on the card. This archive contains code only.
-2. Flash microbit/microbit_k210.py to the micro:bit using https://python.microbit.org/
-   Connect the K210 cable (micro:bit P1 TX, P2 RX, 115200 baud).
-3. Restart the robot. Show one face at a time and press K1 to enrol each of
-   two volunteers. Restarting clears both enrolments.
-
-The camera program is based on Yahboom's Tiny:bit Pro face recognition example.
-https://www.yahboom.net/study/Tinybit-Pro/7724/
-It is the same program for Tasks 2 and 3. No need to flash it twice.
-
-Show either enrolled face again. Check the ID on the K210 screen against
-the digit on the micro:bit. UART slots 0 and 1 appear as digits 1 and 2.
-An unmatched face gives a question mark.
+## Tasks 2 and 3
+1. Copy Tasks2_3/K210/main.py to the TF card root as main.py. Preserve the KPU directory, including yolo_face_detect/face_detect_320x240.kmodel, face_recognization/ld5.kmodel and face_recognization/feature_extraction.kmodel. The Yahboom firmware must provide ybserial and the original MaixPy modules.
+2. Flash Tasks2_3/microbit/microbit_k210.py to the micro:bit. Use the original interface with P1 TX, P2 RX at 115200 baud.
+3. Show one consenting participant at a time. Press K1 to enroll each of two different people. Restarting the K210 clears enrollment.
+4. Check that the same slot scores above 80.5 for three consecutive frames before green confirmation. The LED shows 1 or 2. A question mark indicates an unknown or pending result. No single face for two seconds clears the LED.
