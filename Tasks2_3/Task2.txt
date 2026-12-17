@@ -1,0 +1,18 @@
+Task 2 - Face recognition
+
+Hardware: Yahboom Tiny:bit Pro with the K210 camera.
+
+1. Back up main.py on the K210 TF card. Copy K210/main.py to the card root.
+   Keep the original KPU models on the card. This archive contains code only.
+2. Flash microbit/microbit_k210.py to the micro:bit using https://python.microbit.org/
+   Connect the K210 cable (micro:bit P1 TX, P2 RX, 115200 baud).
+3. Restart the robot. Show one face at a time and press K1 to enrol each of
+   two volunteers. Restarting clears both enrolments.
+
+The camera program is based on Yahboom's Tiny:bit Pro face recognition example.
+https://www.yahboom.net/study/Tinybit-Pro/7724/
+It is the same program for Tasks 2 and 3. No need to flash it twice.
+
+Show either enrolled face again. Check the ID on the K210 screen against
+the digit on the micro:bit. UART slots 0 and 1 appear as digits 1 and 2.
+An unmatched face gives a question mark.

@@ -1,0 +1,21 @@
+Task 3 - SHA-256
+
+Hardware: Yahboom Tiny:bit Pro with the K210 camera.
+
+1. Back up main.py on the K210 TF card. Copy K210/main.py to the card root.
+   Keep the original KPU models on the card. This archive contains code only.
+2. Flash microbit/microbit_k210.py to the micro:bit using https://python.microbit.org/
+   Connect the K210 cable (micro:bit P1 TX, P2 RX, 115200 baud).
+3. Restart the robot. Show one face at a time and press K1 to enrol each of
+   two volunteers. Restarting clears both enrolments.
+
+The camera program is based on Yahboom's Tiny:bit Pro face recognition example.
+https://www.yahboom.net/study/Tinybit-Pro/7724/
+It is the same program for Tasks 2 and 3. No need to flash it twice.
+
+Wait for a green box around an enrolled face, then press K1.
+The K210 hashes the current face feature. The LCD shows the first 16 hex
+characters. The full SHA-256 digest goes to the K210 serial console.
+
+Optional PC check: run python PC/face_hash.py with Python 3.
+This uses fixed bytes, not camera input. Both checks should print True.
