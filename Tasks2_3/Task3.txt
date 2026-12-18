@@ -1,0 +1,15 @@
+Task 3 - SHA-256
+Complete steps 1-4 in Task2.txt before continuing.
+5. Once both people are enrolled, press K1 on a green match. The LCD shows a 16-character digest prefix for up to three seconds. Switch faces or leave the frame to check that it clears immediately. Set PRINT_FULL_DIGEST to False before sharing the serial console publicly.
+6. The digest describes a single feature sample. Different captures of the same person can produce different digests. Do not use digest equality for recognition. Keep biometric data and logs private.
+
+## PC verification
+Run these commands from the extracted folder with Python 3.9 or later.
+
+    python Tasks2_3/PC/face_hash.py
+    python Tasks2_3/PC/face_hash.py --log
+    python test_project.py
+
+The optional log contains synthetic check outcomes only. These offline tests do not validate the physical boards. Repeat the steps above before presenting the revised version as hardware-tested.
+
+Camera pipeline adapted from the [Yahboom Tiny:bit Pro example](https://www.yahboom.net/study/Tinybit-Pro/7724/) and the supplied project code.

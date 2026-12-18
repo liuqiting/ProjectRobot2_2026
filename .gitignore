@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Local captures and private data
+/Evidence/
+/private_data/
+/face_data/
+face_*.jpg
+face_*.jpeg
+face_*.png
+
+# Office temporary files and OS metadata
+~$*
+Thumbs.db
+.DS_Store
