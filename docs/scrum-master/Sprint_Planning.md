@@ -1,6 +1,8 @@
 # Project Robot 2 sprint plan
 
-**17–19 December 2026**
+**Preparation and delivery planning window: 14–19 December 2026**
+
+**Recorded delivery checkpoints: 17–19 December 2026**
 
 The sprint goal is to demonstrate how a face becomes a digit on the micro:bit and show what happens to the face feature after recognition. A viewer should be able to connect every demonstration to a specific source revision.
 
@@ -19,10 +21,11 @@ Roles describe responsibilities. The repository owner can perform all three role
 
 ## Checkpoints and capacity
 
-The first checkpoint was reconstructed on 17 December after the code commits. The seven-task target was set at that review. No earlier daily measurements were available.
+The planning window includes a preparation phase from 14 to 16 December. The earliest supplied source-file timestamps are from 14 December. The 12 remaining stories on that date are a planning baseline added retrospectively. The first recorded count was reconstructed on 17 December after the code commits. No earlier daily measurements were available.
 
 | Checkpoint | Planned open | Decision |
 |---|---:|---|
+| 14 Dec planning baseline | 12 | Allow time to review the supplied code and prepare the hardware. No actual count was recorded. |
 | 17 Dec review and update | 7 | Review P01–P05 against the original footage and PC test run. Record the build decision separately. |
 | 18 Dec close | 3 | Finish P06–P09. Use the available board window for a revised-build retest if possible. Check both personal links before closing P09. |
 | 19 Dec close | 0 | Complete P10–P12. Allow time for video processing, link checks and final submission before 20 December. |
