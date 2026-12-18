@@ -20,3 +20,7 @@ The [revised recognition logic](https://github.com/liuqiting/ProjectRobot2_2026/
 | Scrum Master | Save the build ID at capture time and update the task ledger at each review. | A dated entry links each result to a revision and a specific test. |
 
 If the shared robot is unavailable, keep these checks open and retain the original demonstration. Avoid showing full digests, participant images or private links in the public repository.
+
+## 18 December follow-up
+
+The final slides show the terminal commands and their outputs. I reran both desktop checks after integrating the three roles. This confirmed that repository integration preserved the tested software behaviour. Follow-up timing and display checks on the revised hardware remain outside the recorded demonstration.

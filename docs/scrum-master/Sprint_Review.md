@@ -29,6 +29,12 @@ The first command covers button logic, valid packets, corrupt packets, chunk han
 
 ## Progress and remaining work
 
-The first review closed P01–P05, leaving seven items. Documenting the build decision and checking the Agile records closed P06 and P07, leaving five. Both observations belong to 17 December. The two-item difference from the day’s target reflects documentation work completed early. The remaining work includes two reports, the presentation, integration and final submission. Later results are unrecorded.
+The first review closed P01–P05, leaving seven items. Documenting the build decision and checking the Agile records closed P06 and P07, leaving five. Both observations belong to 17 December. The two-item difference from the day’s target reflects documentation work completed early. The remaining work at that checkpoint included two reports, the presentation, integration and final submission.
 
 See the [retrospective](Sprint_Retrospective.md) for the change prompted by the unknown-face test.
+
+## 18 December integration review
+
+The Social-Technical Analysis Report and the Career Development Plan are complete (P08 and P09). The latter includes the online CV and portfolio. All three roles were integrated without conflicts (P11). The merged code passed eight regression tests and four synthetic SHA-256 checks.
+
+The 18 December burndown has two remaining items against three planned. The presentation is recorded and the slide deck includes the desktop output. P10 remains in progress until the Bilibili link is available. P12 remains open until the submission is confirmed. The 19 December actual is unrecorded.
